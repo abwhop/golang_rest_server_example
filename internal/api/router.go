@@ -44,7 +44,7 @@ func SetupRouter(
 	router.Use(prometheusMiddleware(metrics))
 	router.Use(authController.BasicAuth)
 
-	router.POST("/mail_send", mailController.SendUserMail) // POST /v1/users/thanks
+	router.POST("/mail_send", mailController.SendUserMail)
 
 	return router
 }
